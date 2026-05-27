@@ -9,7 +9,7 @@ description = "Steelman both sides of any technical decision using Claude Opus 4
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Bhupendra Gurjar", email = "bgurjar05.bg@gmail.com" }]
+authors = [{ name = "Bhupendra Tale", email = "bgurjar05.bg@gmail.com" }]
 keywords = ["decision", "architecture", "steelman", "llm", "claude", "opus", "anthropic", "cli"]
 classifiers = [
     "Development Status :: 4 - Beta",
